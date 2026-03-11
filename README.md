@@ -1,4 +1,7 @@
 # RDK-X5-IMU--V1
+本仓库适用于X5 4.0.x之前的系统镜像版本，
+TODO：4.0.x之后的版本需要修改代码中data_sync相关部分
+
 BMI088 i2c配置
 准备步骤
 - 跳线帽连接
@@ -69,4 +72,6 @@ source /opt/tros/humble/setup.bash
 ros2 topic echo /imu_data
 ![alt text](image-8.png)
 6. 若无消息请测量sck引脚确保有高低电平变化信号
+
+
 
